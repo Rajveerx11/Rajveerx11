@@ -1,8 +1,8 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-07 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-08 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-07 through 2026-12-07 (inclusive).
+Calendar: 2025-12-08 through 2026-12-08 (inclusive).
 Total contributions in this window: **3,172**.
 
 | Metric | Recorded value | Detail |
@@ -41,7 +41,6 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-07 | 0 |
 | 2025-12-08 | 1 |
 | 2025-12-09 | 1 |
 | 2025-12-10 | 0 |
@@ -407,9 +406,10 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-05 | 0 |
 | 2026-12-06 | 0 |
 | 2026-12-07 | 0 |
+| 2026-12-08 | 0 |
 
 </details>
 
 ## Additional public profile counts
 
-Public merged PRs, all time: 260. Owned public non-forks: 22. Stars across those repositories: 36. Followers at refresh: 14.
+Public merged PRs, all time: 259. Owned public non-forks: 22. Stars across those repositories: 36. Followers at refresh: 14.
