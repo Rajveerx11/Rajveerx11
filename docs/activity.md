@@ -1,18 +1,18 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-12 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-14 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-12 through 2026-12-12 (inclusive).
-Total contributions in this window: **3,198**.
+Calendar: 2025-12-14 through 2026-12-14 (inclusive).
+Total contributions in this window: **3,264**.
 
 | Metric | Recorded value | Detail |
 | --- | ---: | --- |
-| current streak | 4 days | today / yesterday; UTC |
+| current streak | 6 days | today / yesterday; UTC |
 | longest streak | 30 days | within displayed window |
-| contributions | 3,198 | in the last year |
-| active days | 226 / 366 | 62% of displayed days |
+| contributions | 3,264 | in the last year |
+| active days | 228 / 366 | 62% of displayed days |
 | best day | 106 | 2026-09-12 |
-| avg / active day | 14.2 | contributions |
+| avg / active day | 14.3 | contributions |
 
 Longest streak is window-scoped. Best-day ties use the earliest day. Average divides contributions by active days, not all calendar days. Calendar counts follow GitHub contribution rules and may include anonymized private counts; no private repository metadata is published.
 
@@ -34,15 +34,13 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-09 | 918 |
 | 2026-10 | 320 |
 | 2026-11 | 232 |
-| 2026-12 | 36 |
+| 2026-12 | 102 |
 
 <details>
 <summary>Daily calendar counts (text equivalent of every heatmap cell)</summary>
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-12 | 0 |
-| 2025-12-13 | 0 |
 | 2025-12-14 | 0 |
 | 2025-12-15 | 0 |
 | 2025-12-16 | 3 |
@@ -406,10 +404,12 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-09 | 8 |
 | 2026-12-10 | 14 |
 | 2026-12-11 | 2 |
-| 2026-12-12 | 4 |
+| 2026-12-12 | 5 |
+| 2026-12-13 | 49 |
+| 2026-12-14 | 16 |
 
 </details>
 
 ## Additional public profile counts
 
-Public merged PRs, all time: 262. Owned public non-forks: 22. Stars across those repositories: 36. Followers at refresh: 13.
+Public merged PRs, all time: 262. Owned public non-forks: 24. Stars across those repositories: 36. Followers at refresh: 12.
