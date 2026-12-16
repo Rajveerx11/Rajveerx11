@@ -1,18 +1,18 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-14 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-16 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-14 through 2026-12-14 (inclusive).
-Total contributions in this window: **3,264**.
+Calendar: 2025-12-16 through 2026-12-16 (inclusive).
+Total contributions in this window: **3,268**.
 
 | Metric | Recorded value | Detail |
 | --- | ---: | --- |
-| current streak | 6 days | today / yesterday; UTC |
+| current streak | 8 days | today / yesterday; UTC |
 | longest streak | 30 days | within displayed window |
-| contributions | 3,264 | in the last year |
-| active days | 228 / 366 | 62% of displayed days |
+| contributions | 3,268 | in the last year |
+| active days | 230 / 366 | 63% of displayed days |
 | best day | 106 | 2026-09-12 |
-| avg / active day | 14.3 | contributions |
+| avg / active day | 14.2 | contributions |
 
 Longest streak is window-scoped. Best-day ties use the earliest day. Average divides contributions by active days, not all calendar days. Calendar counts follow GitHub contribution rules and may include anonymized private counts; no private repository metadata is published.
 
@@ -34,15 +34,13 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-09 | 918 |
 | 2026-10 | 320 |
 | 2026-11 | 232 |
-| 2026-12 | 102 |
+| 2026-12 | 106 |
 
 <details>
 <summary>Daily calendar counts (text equivalent of every heatmap cell)</summary>
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-14 | 0 |
-| 2025-12-15 | 0 |
 | 2025-12-16 | 3 |
 | 2025-12-17 | 0 |
 | 2025-12-18 | 1 |
@@ -407,6 +405,8 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-12 | 5 |
 | 2026-12-13 | 49 |
 | 2026-12-14 | 16 |
+| 2026-12-15 | 2 |
+| 2026-12-16 | 2 |
 
 </details>
 
