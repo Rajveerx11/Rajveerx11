@@ -1,16 +1,16 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-18 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-19 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-18 through 2026-12-18 (inclusive).
-Total contributions in this window: **3,304**.
+Calendar: 2025-12-19 through 2026-12-19 (inclusive).
+Total contributions in this window: **3,303**.
 
 | Metric | Recorded value | Detail |
 | --- | ---: | --- |
-| current streak | 9 days | today / yesterday; UTC |
+| current streak | 0 days | today / yesterday; UTC |
 | longest streak | 30 days | within displayed window |
-| contributions | 3,304 | in the last year |
-| active days | 230 / 366 | 63% of displayed days |
+| contributions | 3,303 | in the last year |
+| active days | 229 / 366 | 63% of displayed days |
 | best day | 106 | 2026-09-12 |
 | avg / active day | 14.4 | contributions |
 
@@ -22,7 +22,7 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 
 | Month | Contributions |
 | --- | ---: |
-| 2025-12 | 2 |
+| 2025-12 | 1 |
 | 2026-01 | 101 |
 | 2026-02 | 15 |
 | 2026-03 | 2 |
@@ -41,7 +41,6 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-18 | 1 |
 | 2025-12-19 | 0 |
 | 2025-12-20 | 0 |
 | 2025-12-21 | 0 |
@@ -407,6 +406,7 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-16 | 29 |
 | 2026-12-17 | 9 |
 | 2026-12-18 | 0 |
+| 2026-12-19 | 0 |
 
 </details>
 
