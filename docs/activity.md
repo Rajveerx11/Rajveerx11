@@ -1,8 +1,8 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-25 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-26 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-25 through 2026-12-25 (inclusive).
+Calendar: 2025-12-26 through 2026-12-26 (inclusive).
 Total contributions in this window: **3,373**.
 
 | Metric | Recorded value | Detail |
@@ -41,7 +41,6 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-25 | 0 |
 | 2025-12-26 | 0 |
 | 2025-12-27 | 0 |
 | 2025-12-28 | 0 |
@@ -407,6 +406,7 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-23 | 0 |
 | 2026-12-24 | 20 |
 | 2026-12-25 | 4 |
+| 2026-12-26 | 0 |
 
 </details>
 
