@@ -1,16 +1,16 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-26 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-28 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-26 through 2026-12-26 (inclusive).
-Total contributions in this window: **3,373**.
+Calendar: 2025-12-28 through 2026-12-28 (inclusive).
+Total contributions in this window: **3,408**.
 
 | Metric | Recorded value | Detail |
 | --- | ---: | --- |
 | current streak | 2 days | today / yesterday; UTC |
 | longest streak | 30 days | within displayed window |
-| contributions | 3,373 | in the last year |
-| active days | 234 / 366 | 64% of displayed days |
+| contributions | 3,408 | in the last year |
+| active days | 236 / 366 | 64% of displayed days |
 | best day | 106 | 2026-09-12 |
 | avg / active day | 14.4 | contributions |
 
@@ -34,15 +34,13 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-09 | 918 |
 | 2026-10 | 320 |
 | 2026-11 | 232 |
-| 2026-12 | 215 |
+| 2026-12 | 250 |
 
 <details>
 <summary>Daily calendar counts (text equivalent of every heatmap cell)</summary>
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-26 | 0 |
-| 2025-12-27 | 0 |
 | 2025-12-28 | 0 |
 | 2025-12-29 | 0 |
 | 2025-12-30 | 1 |
@@ -407,9 +405,11 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-24 | 20 |
 | 2026-12-25 | 4 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 7 |
+| 2026-12-28 | 28 |
 
 </details>
 
 ## Additional public profile counts
 
-Public merged PRs, all time: 263. Owned public non-forks: 25. Stars across those repositories: 36. Followers at refresh: 12.
+Public merged PRs, all time: 263. Owned public non-forks: 26. Stars across those repositories: 36. Followers at refresh: 12.
