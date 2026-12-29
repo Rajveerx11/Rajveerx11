@@ -1,18 +1,18 @@
 # GitHub activity snapshot
 
-Snapshot: 2026-12-28 UTC. Daily refresh, not live telemetry.
+Snapshot: 2026-12-29 UTC. Daily refresh, not live telemetry.
 
-Calendar: 2025-12-28 through 2026-12-28 (inclusive).
-Total contributions in this window: **3,408**.
+Calendar: 2025-12-29 through 2026-12-29 (inclusive).
+Total contributions in this window: **3,478**.
 
 | Metric | Recorded value | Detail |
 | --- | ---: | --- |
-| current streak | 2 days | today / yesterday; UTC |
+| current streak | 3 days | today / yesterday; UTC |
 | longest streak | 30 days | within displayed window |
-| contributions | 3,408 | in the last year |
-| active days | 236 / 366 | 64% of displayed days |
+| contributions | 3,478 | in the last year |
+| active days | 237 / 366 | 65% of displayed days |
 | best day | 106 | 2026-09-12 |
-| avg / active day | 14.4 | contributions |
+| avg / active day | 14.7 | contributions |
 
 Longest streak is window-scoped. Best-day ties use the earliest day. Average divides contributions by active days, not all calendar days. Calendar counts follow GitHub contribution rules and may include anonymized private counts; no private repository metadata is published.
 
@@ -34,14 +34,13 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-09 | 918 |
 | 2026-10 | 320 |
 | 2026-11 | 232 |
-| 2026-12 | 250 |
+| 2026-12 | 320 |
 
 <details>
 <summary>Daily calendar counts (text equivalent of every heatmap cell)</summary>
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-28 | 0 |
 | 2025-12-29 | 0 |
 | 2025-12-30 | 1 |
 | 2025-12-31 | 0 |
@@ -406,10 +405,11 @@ Longest streak is window-scoped. Best-day ties use the earliest day. Average div
 | 2026-12-25 | 4 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 7 |
-| 2026-12-28 | 28 |
+| 2026-12-28 | 41 |
+| 2026-12-29 | 57 |
 
 </details>
 
 ## Additional public profile counts
 
-Public merged PRs, all time: 263. Owned public non-forks: 26. Stars across those repositories: 36. Followers at refresh: 12.
+Public merged PRs, all time: 284. Owned public non-forks: 26. Stars across those repositories: 36. Followers at refresh: 12.
