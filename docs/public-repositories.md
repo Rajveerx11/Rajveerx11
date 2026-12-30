@@ -1,6 +1,6 @@
 # Public repositories
 
-GitHub API snapshot: 2026-12-29 (UTC).
+GitHub API snapshot: 2026-12-30 (UTC).
 
 Public repositories from Rajveerx11, neuratile, and Government-Polytechnic-Solapur. Forks are identified; inclusion does not imply sole authorship. Private repositories and the profile repository are excluded. Descriptions are supplied by the repositories.
 
@@ -11,9 +11,9 @@ Public repositories from Rajveerx11, neuratile, and Government-Polytechnic-Solap
 | [Rajveerx11/obsidian-graph-intelligence](https://github.com/Rajveerx11/obsidian-graph-intelligence) | TypeScript | Non-fork | Used to manage your obsidian vault and notes along with graphs |
 | [neuratile/Tessera](https://github.com/neuratile/Tessera) | Rust | Non-fork | Local-first AI testing IDE. Static analysis → test plans, cases, defect and bug reports — runs fully on your machine. Tauri + Rust + React + Ollama. |
 | [Rajveerx11/VaultX](https://github.com/Rajveerx11/VaultX) | Kotlin | Non-fork | No public description supplied. |
+| [Rajveerx11/proof-of-work](https://github.com/Rajveerx11/proof-of-work) | Python | Non-fork | Verification gate that catches AI coding agents faking completed work: re-runs real tests, detects deleted or weakened tests and fake passes, and signs every verdict into a tamper-evident audit log. |
 | [Rajveerx11/neura](https://github.com/Rajveerx11/neura) | TypeScript | Non-fork | Windows-first AI coding agent for the terminal. Edit and review code, run commands in an offline sandbox, and turn local documents into lessons with citations. For development and testing only. |
 | [Rajveerx11/skills](https://github.com/Rajveerx11/skills) | JavaScript | Non-fork | My Agent skills collection |
-| [Rajveerx11/proof-of-work](https://github.com/Rajveerx11/proof-of-work) | Python | Non-fork | Verification gate that catches AI coding agents faking completed work: re-runs real tests, detects deleted or weakened tests and fake passes, and signs every verdict into a tamper-evident audit log. |
 | [Rajveerx11/gfi-scout](https://github.com/Rajveerx11/gfi-scout) | Python | Non-fork | MCP for Finding Good First Issues for open-source contributions |
 | [Rajveerx11/AgentWisper](https://github.com/Rajveerx11/AgentWisper) | Python | Non-fork | Minimal local-first voice dictation for developers and coding agents. |
 | [Rajveerx11/pr-reliability-platform](https://github.com/Rajveerx11/pr-reliability-platform) | Python | Non-fork | Approval-first GitHub App for evidence-backed AI pull request review. |
